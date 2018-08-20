@@ -13,3 +13,9 @@ We used Joomla subform field in this module to provide easy and fast usage for y
 **4) Truncate the long titles**   
 **5) Showing announcements in a pretty modal view**     
 **6) CSS control for styling**         
+
+## Donate to support us
+                                                                   
+[![Donate with Bitcoin](https://en.cryptobadges.io/badge/small/16f1DStB3YG3R4BMTa1zGYRxN9i7FAqtUX)](https://en.cryptobadges.io/donate/16f1DStB3YG3R4BMTa1zGYRxN9i7FAqtUX)
+                                                   
+  [![Donate with Bitcoin](https://en.cryptobadges.io/badge/big/16f1DStB3YG3R4BMTa1zGYRxN9i7FAqtUX)](https://en.cryptobadges.io/donate/16f1DStB3YG3R4BMTa1zGYRxN9i7FAqtUX)
