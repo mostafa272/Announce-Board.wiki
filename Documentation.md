@@ -19,4 +19,10 @@ In the **Style** section, we have following fields:
 ![](https://github.com/mostafa272/Announce-Board/blob/master/back4.png)        
 ![](https://github.com/mostafa272/Announce-Board/blob/master/back5.png)         
         
-Add your custom CSS code to each field to style it.  
+Add your custom CSS code to each field to style it.                                              
+                                                              
+## Donate to support us
+                                                                   
+[![Donate with Bitcoin](https://en.cryptobadges.io/badge/small/16f1DStB3YG3R4BMTa1zGYRxN9i7FAqtUX)](https://en.cryptobadges.io/donate/16f1DStB3YG3R4BMTa1zGYRxN9i7FAqtUX)
+                                                   
+  [![Donate with Bitcoin](https://en.cryptobadges.io/badge/big/16f1DStB3YG3R4BMTa1zGYRxN9i7FAqtUX)](https://en.cryptobadges.io/donate/16f1DStB3YG3R4BMTa1zGYRxN9i7FAqtUX)
